@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mercedes-Maybach | Recreación</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top px-4 py-3">
+        <div class="container-fluid position-relative">
+            <div class="d-none d-lg-flex" id="navbarNavLeft">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#">Modelos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Comprar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Marca</a></li>
+                </ul>
+            </div>
+
+            <a class="navbar-brand logo-center position-absolute top-50 start-50 translate-middle" href="#">
+                <img src="img/mercedes_star_logo.png" alt="Mercedes Star" height="40">
+            </a>
+
+            <div class="d-flex ms-auto align-items-center" id="navbarNavRight">
+                <span class="text-white small me-3 d-none d-sm-inline">Proveedor</span>
+                <a class="nav-link me-3" href="#"><i class="bi bi-search text-white"></i></a> 
+                <a class="nav-link me-3" href="#"><i class="bi bi-heart text-white"></i></a> 
+                <a class="nav-link me-3" href="#"><i class="bi bi-cart text-white"></i></a> 
+                <a class="btn btn-outline-light btn-sm" href="#">Iniciar sesión</a>
+            </div>
+        </div>
+    </nav>
+
+    <div id="maybachHeroCarousel" class="carousel slide carousel-fade vh-100" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#maybachHeroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#maybachHeroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#maybachHeroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner h-100">
+            <div class="carousel-item active h-100" style="background-image: url('img/maybach1.jpg');">
+                <div class="container h-100 d-flex flex-column justify-content-center hero-text-area text-white">
+                    <h1 class="display-3 fw-bold serif-font mb-3">El Arte de llegar.</h1>
+                    <p class="lead mb-4 small-subtitle">Nuevo Mercedes-Maybach Clase S.</p>
+                    <a href="#" class="btn btn-light custom-discover-btn">Descúbrelo</a>
+                </div>
+            </div>
+
+            <div class="carousel-item h-100" style="background-image: url('img/maybach2.jpg');">
+                <div class="container h-100 d-flex flex-column justify-content-center hero-text-area text-white text-end">
+                    <h1 class="display-3 fw-bold serif-font mb-3">Lujo sin concesiones.</h1>
+                    <a href="#" class="btn btn-outline-light custom-discover-btn ms-auto">Configurar</a>
+                </div>
+            </div>
+
+            <div class="carousel-item h-100" style="background-image: url('img/maybach3.jpg');">
+                <div class="container h-100 d-flex flex-column justify-content-center hero-text-area text-white">
+                    <h1 class="display-4 fw-bold serif-font mb-3">Maybach.</h1>
+                    <p class="lead mb-4 small-subtitle">El pináculo del diseño.</p>
+                </div>
+            </div>
+        </div> 
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#maybachHeroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#maybachHeroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <div class="container-fluid overlays-container position-relative">
+        <div class="position-absolute bottom-0 start-50 translate-middle-x mb-5 text-center d-none d-sm-block">
+            <img src="img/maybach_wordmark_light.png" alt="Maybach Logo" height="25" style="opacity: 0.6;">
+        </div>
+
+        <div class="classification-text position-absolute top-50 end-0 translate-middle-y text-white pe-1 d-none d-lg-block" style="writing-mode: vertical-rl; text-orientation: mixed; font-size: 0.65rem; opacity: 0.5; letter-spacing: 0.8px;">
+            SISTEMA DE ASISTENCIA A LA CONDUCCIÓN | MERCEDES-BENZ PERÚ
+        </div>
+    </div>
+
+    <div class="help-widget position-fixed bottom-0 end-0 m-3 p-3 bg-white text-dark rounded-pill shadow d-flex align-items-center" style="z-index: 1050; cursor: pointer;">
+        <button type="button" class="btn-close me-2 small" aria-label="Cerrar" style="font-size: 0.7rem; color: #888; border:none; background: none;">✕</button>
+        <div class="text-start pe-3">
+            <p class="mb-0 fw-bold small">¿Puedo ayudarte?</p>
+            <p class="mb-0 text-muted" style="font-size: 0.7rem;">Descubre nuestras formas de contacto</p>
+        </div>
+        <div class="rounded-circle-avatar" style="width: 40px; height: 40px; background-image: url('img/avatar-support.jpg'); background-size: cover; border-radius: 50%;"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
